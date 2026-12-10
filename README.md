@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="1000" height="1000" alt="b91b0beb-68bf-4e4a-ac9c-570c5c298890_removalai_preview" src="https://github.com/user-attachments/assets/0df0f494-3b96-4b52-ab9b-d5c9f135e1ad" />
+
 
 <!--
 **kazimirkariuki/kazimirkariuki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
